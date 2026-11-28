@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rohan Jurado</title>
+<meta name="description" content="Rohan Jurado, biomedical engineer in Sydney, working on wearable medical devices.">
+<meta property="og:title" content="Rohan Jurado">
+<meta property="og:description" content="Biomedical engineer in Sydney, working on wearable medical devices.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+  :root { --ink:#0e0e0e; --mute:#6f6f6f; --pink:#e2186f; --rule:#dcdcdc; --ph:#ececec; --wash:#fff3f8; }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body { margin:0; background:#fff; color:var(--ink); font:17px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  a { color:inherit; }
+  .wrap { max-width:1312px; margin:0 auto; padding:0 64px; }
+
+  /* Photo slot: shows the photo if the file exists, otherwise a grey box naming the file to add. */
+  .ph { position:relative; background:var(--ph); overflow:hidden; }
+  .ph img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+  .ph span { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; padding:8px;
+             color:#9d9d9d; font-size:13px; text-align:center; }
+
+  header.top { display:grid; grid-template-columns:1fr 1fr; gap:40px; padding-top:52px; }
+  .name { font-weight:500; font-size:76px; line-height:.95; letter-spacing:-.02em; margin:0; }
+  .who { font-size:24px; line-height:1.3; margin:6px 0 0; max-width:560px; }
+  .contact { font-size:15px; margin-top:22px; display:flex; flex-wrap:wrap; gap:6px 18px; }
+
+  section.wrap { padding-top:64px; }
+  h2 { font-size:15px; font-weight:500; margin:0 0 16px; padding-bottom:10px; border-bottom:1px solid var(--ink);
+       display:flex; justify-content:space-between; }
+  h2 span { color:var(--mute); font-weight:400; }
+
+  .now { display:grid; grid-template-columns:1fr 1.25fr; gap:48px; }
+  .now .role { font-size:15px; color:var(--mute); margin:0 0 4px; }
+  .now .company { font-size:15px; color:var(--mute); margin:0 0 14px; }
+  .now h3 { font-weight:500; font-size:44px; line-height:1.05; letter-spacing:-.01em; margin:0 0 16px; color:var(--pink); }
+  .now p { margin:0 0 14px; max-width:470px; }
+  p.skills { font-size:15px; color:var(--mute); margin-top:22px; max-width:470px; }
+  p.skills b, td.t b { display:block; font-weight:500; color:var(--ink); font-size:13px; margin-bottom:2px; }
+  .now-gal { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; align-content:start; }
+  .now-gal figure { margin:0; position:relative; height:150px; background:var(--ph); overflow:hidden; }
+  .now-gal figure.big { grid-column:1 / -1; height:360px; }
+  .now-gal img { width:100%; height:100%; object-fit:cover; display:block; }
+
+  table { border-collapse:collapse; width:100%; }
+  td { padding:16px 14px 16px 0; border-bottom:1px solid var(--rule); vertical-align:top; }
+  td.y { color:var(--mute); width:110px; }
+  td.p { font-weight:500; font-size:19px; width:28%; }
+  td.t { color:var(--mute); font-size:15px; width:20%; }
+  td.i { width:150px; padding-right:0; }
+  td.i .ph { height:84px; }
+  tbody tr:hover td { background:var(--wash); }
+  tbody tr:hover td.p { color:var(--pink); }
+
+  .gal-note { display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-bottom:20px; }
+  .gal-note p { margin:0; }
+  .gal-note p.skills { margin-top:14px; }
+  .gal { display:grid; grid-template-columns:repeat(6,1fr); grid-auto-rows:150px; gap:10px; }
+  .gal .ph:nth-child(1) { grid-column:span 3; grid-row:span 2; }
+  .gal .ph:nth-child(2) { grid-column:span 3; }
+  .gal .ph:nth-child(3) { grid-column:span 2; }
+  .gal .ph:nth-child(4) { grid-column:span 1; }
+  .gal .ph:nth-child(5) { grid-column:span 2; grid-row:span 2; }
+  .gal .ph:nth-child(6) { grid-column:span 4; grid-row:span 2; }
+
+  footer { margin-top:80px; border-top:1px solid var(--ink); }
+  footer .wrap { padding-top:30px; padding-bottom:50px; display:flex; justify-content:space-between; font-size:15px; }
+
+  @media (max-width: 860px) {
+    .wrap { padding:0 22px; }
+    header.top, .now, .gal-note { grid-template-columns:1fr; gap:20px; }
+    header.top { padding-top:32px; }
+    .name { font-size:52px; }
+    .who { font-size:20px; }
+    section.wrap { padding-top:48px; }
+    .now h3 { font-size:34px; }
+    .now-gal figure.big { height:220px; }
+    .now-gal figure { height:100px; }
+    td.i { display:none; }
+    table, tbody, td { display:block; }
+    tr { display:grid; grid-template-columns:72px 1fr; gap:4px 0; padding:14px 0; border-bottom:1px solid var(--rule); }
+    td { border:0; padding:0; width:auto !important; }
+    td.y { font-size:15px; grid-row:span 2; }
+    td.p { font-size:17px; }
+    td:not(.y):not(.p) { grid-column:2; font-size:16px; }
+    td.t { font-size:14px; margin-top:6px; }
+    tbody tr:hover td { background:none; }
+    .gal { grid-template-columns:1fr 1fr; grid-auto-rows:140px; }
+    .gal .ph:nth-child(n) { grid-column:span 1; grid-row:span 1; }
+    .gal .ph:nth-child(1), .gal .ph:nth-child(6) { grid-column:span 2; grid-row:span 2; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top wrap">
+  <h1 class="name">Rohan<br>Jurado</h1>
+  <div>
+    <p class="who">Biomedical engineer in Sydney, with degrees in mechatronics and computer science. I work on wearable medical devices, from the firmware on the board to the housing on the ankle.</p>
+    <nav class="contact">
+      <a href="mailto:rohanjurado@yahoo.com.ph">rohanjurado@yahoo.com.ph</a>
+      <a href="https://www.linkedin.com/in/rohanjurado/">LinkedIn</a>
+      <a href="https://github.com/RohanJurado">GitHub</a>
+      <a href="mailto:rohanjurado@yahoo.com.ph?subject=CV%20request">CV on request</a>
+    </nav>
+  </div>
+</header>
+
+<section class="wrap" id="now">
+  <h2>Now <span>2026</span></h2>
+  <div class="now">
+    <div>
+      <p class="role">Biomedical Engineer at Walking Tall, 2026 to now</p>
+      <p class="company"><a href="https://walkingtallhealth.com.au/">Walking Tall</a> is a Sydney medical device company working to help people with Parkinson's walk.</p>
+      <h3>onBeat</h3>
+      <p>A pair of ankle-worn bands that give rhythmic cues to help people with Parkinson's start walking and keep walking, especially through freezing of gait.</p>
+      <p>I work across the whole device: the firmware, the risk management that keeps it safe, and the housing and charging case.</p>
+      <p class="skills"><b>Skills</b>C, Zephyr RTOS (nRF5340), Bluetooth LE, FMEA, ISO 14971, ISO 13485, SolidWorks, CadQuery, 3D printing</p>
+    </div>
+    <div class="now-gal">
+      <figure class="big"><img src="assets/now/cases_render.jpg" alt="Render of the 3D-printed onBeat charging case, one closed and one open with both devices inside"></figure>
+      <figure><img src="assets/now/device_exploded_render.jpg" alt="Exploded render of the onBeat device"></figure>
+      <figure><img src="assets/now/device_photo.jpg" alt="The onBeat device"></figure>
+      <figure><img src="assets/now/band_photo.jpg" alt="An onBeat band with the device fitted"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="projects">
+  <h2>Previous projects <span>4</span></h2>
+  <table>
+    <tbody>
+      <tr>
+        <td class="y">2025</td>
+        <td class="p">Restoring touch after spinal cord injury</td>
+        <td>Honours thesis with UNSW and NeuRA's NeuroRecovery Research Hub: a Bluetooth haptic foot device synced to a VR walking app, as a new rehabilitation aid for dis-complete spinal cord injury.</td>
+        <td class="t"><b>Skills</b>C, Zephyr RTOS, Bluetooth LE, haptic motor drivers, VR (PICO), 3D printing</td>
+        <td class="i"><div class="ph"><span>projects/thesis.jpg</span><img src="assets/projects/thesis.jpg" alt="Me testing the prototype in a seated VR walking task" onerror="this.remove()"></div></td>
+      </tr>
+      <tr>
+        <td class="y">2025</td>
+        <td class="p"><a href="https://funwattle.netlify.app/" style="text-decoration:none">FunWattle</a></td>
+        <td>Capstone: a gamified speech-therapy app for children, with parent, therapist and child dashboards and AI feedback on practice. I was client lead and designed the frontend in Figma.</td>
+        <td class="t"><b>Skills</b>React Native, Django, PostgreSQL, Figma, client liaison</td>
+        <td class="i"><div class="ph"><span>projects/funwattle.jpg</span><img src="assets/projects/funwattle.jpg" alt="FunWattle splash screen" onerror="this.remove()"></div></td>
+      </tr>
+      <tr>
+        <td class="y">2025</td>
+        <td class="p"><a href="https://github.com/RohanJurado/SydneyFishIdentifier" style="text-decoration:none">Sydney Fish Identifier</a></td>
+        <td>A YOLOv8 model that finds and names Sydney fish in a photo (flathead, Australian salmon and kingfish so far), fine-tuned from Fish4Knowledge on my own annotated set.</td>
+        <td class="t"><b>Skills</b>Python, YOLOv8, computer vision, RoboFlow</td>
+        <td class="i"><div class="ph"><span>projects/fish.jpg</span><img src="assets/projects/fish.jpg" style="object-position:center top" alt="The model boxing a kingfish" onerror="this.remove()"></div></td>
+      </tr>
+      <tr>
+        <td class="y">2021 to 2023</td>
+        <td class="p">Circuitwise Electronics</td>
+        <td>Production intern at a PCB manufacturer: test-log analysis, ISO 9001 and 13485 records, and clean results in every third-party audit.</td>
+        <td class="t"><b>Skills</b>Python, PCB testing, ISO 9001, ISO 13485, quality control</td>
+        <td class="i"></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+
+<section class="wrap" id="education">
+  <h2>Education</h2>
+  <table>
+    <tbody>
+      <tr>
+        <td class="y">2020 to 2026</td>
+        <td class="p">Mechatronic Engineering (Honours) and Computer Science</td>
+        <td>UNSW Sydney. Double degree. Thesis: Restoring Touch Perception in Discomplete Spinal Cord Injury.</td>
+        <td class="t"><b>Skills</b>C, C++, Python, Java, JavaScript, SQL, React, Flask, PostgreSQL, Git, Linux, SolidWorks</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<footer>
+  <div class="wrap"><span>Rohan Jurado, Sydney</span><a href="mailto:rohanjurado@yahoo.com.ph">Email</a></div>
+</footer>
+
+</body>
+</html>
