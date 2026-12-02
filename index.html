@@ -39,9 +39,10 @@
   .now p { margin:0 0 14px; max-width:470px; }
   p.skills { font-size:15px; color:var(--mute); margin-top:22px; max-width:470px; }
   p.skills b, td.t b { display:block; font-weight:500; color:var(--ink); font-size:13px; margin-bottom:2px; }
-  .now-gal { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; align-content:start; }
-  .now-gal figure { margin:0; position:relative; height:150px; background:var(--ph); overflow:hidden; }
+  .now-gal { display:grid; grid-template-columns:repeat(6,1fr); gap:10px; align-content:start; }
+  .now-gal figure { margin:0; position:relative; grid-column:span 2; height:150px; background:var(--ph); overflow:hidden; }
   .now-gal figure.big { grid-column:1 / -1; height:360px; }
+  .now-gal figure.half { grid-column:span 3; height:300px; }
   .now-gal img { width:100%; height:100%; object-fit:cover; display:block; }
 
   table { border-collapse:collapse; width:100%; }
@@ -82,7 +83,7 @@
     .contact { gap:8px 18px; }
     .now h3 { font-size:36px; }
     .now-gal { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:8px; margin-right:-20px; padding-right:20px; scrollbar-width:none; }
-    .now-gal figure, .now-gal figure.big { flex:0 0 84%; height:240px; scroll-snap-align:start; }
+    .now-gal figure, .now-gal figure.big, .now-gal figure.half { flex:0 0 84%; height:240px; scroll-snap-align:start; }
     tr { display:flex; flex-direction:column; padding:0 0 26px; margin-bottom:22px; border-bottom:1px solid var(--rule); }
     td.i { order:-2; margin-bottom:12px; }
     td.i .ph { height:auto; aspect-ratio:16/9; }
@@ -129,6 +130,8 @@
     </div>
     <div class="now-gal">
       <figure class="big"><img src="assets/now/cases_render.jpg" alt="Render of the 3D-printed onBeat charging case, one closed and one open with both devices inside"></figure>
+      <figure class="half"><img src="assets/now/case_open_photo.jpg" alt="The 3D-printed onBeat charging case, open"></figure>
+      <figure class="half"><img src="assets/now/case_closed_photo.jpg" alt="The 3D-printed onBeat charging case, closed"></figure>
       <figure><img src="assets/now/device_exploded_render.jpg" alt="Exploded render of the onBeat device"></figure>
       <figure><img src="assets/now/device_photo.jpg" alt="The onBeat device"></figure>
       <figure><img src="assets/now/band_photo.jpg" alt="An onBeat band with the device fitted"></figure>
