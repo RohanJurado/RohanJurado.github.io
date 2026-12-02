@@ -54,42 +54,51 @@
   tbody tr:hover td { background:var(--wash); }
   tbody tr:hover td.p { color:var(--pink); }
 
-  .gal-note { display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-bottom:20px; }
-  .gal-note p { margin:0; }
-  .gal-note p.skills { margin-top:14px; }
-  .gal { display:grid; grid-template-columns:repeat(6,1fr); grid-auto-rows:150px; gap:10px; }
-  .gal .ph:nth-child(1) { grid-column:span 3; grid-row:span 2; }
-  .gal .ph:nth-child(2) { grid-column:span 3; }
-  .gal .ph:nth-child(3) { grid-column:span 2; }
-  .gal .ph:nth-child(4) { grid-column:span 1; }
-  .gal .ph:nth-child(5) { grid-column:span 2; grid-row:span 2; }
-  .gal .ph:nth-child(6) { grid-column:span 4; grid-row:span 2; }
+  .ld-note { display:grid; grid-template-columns:1fr 1.25fr; gap:48px; margin-bottom:20px; }
+  .ld-note p { margin:0; max-width:470px; }
+  .ld-note p.cap { color:var(--mute); font-size:15px; }
+  .ld { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+  .ld figure { margin:0; aspect-ratio:3/4; background:var(--ph); overflow:hidden; }
+  .ld img { width:100%; height:100%; object-fit:cover; display:block; }
 
   footer { margin-top:80px; border-top:1px solid var(--ink); }
   footer .wrap { padding-top:30px; padding-bottom:50px; display:flex; justify-content:space-between; font-size:15px; }
 
   @media (max-width: 860px) {
-    .wrap { padding:0 22px; }
-    header.top, .now, .gal-note { grid-template-columns:1fr; gap:20px; }
-    header.top { padding-top:32px; }
-    .name { font-size:52px; }
-    .who { font-size:20px; }
-    section.wrap { padding-top:48px; }
-    .now h3 { font-size:34px; }
-    .now-gal figure.big { height:220px; }
-    .now-gal figure { height:100px; }
-    td.i { display:none; }
-    table, tbody, td { display:block; }
-    tr { display:grid; grid-template-columns:72px 1fr; gap:4px 0; padding:14px 0; border-bottom:1px solid var(--rule); }
-    td { border:0; padding:0; width:auto !important; }
-    td.y { font-size:15px; grid-row:span 2; }
-    td.p { font-size:17px; }
-    td:not(.y):not(.p) { grid-column:2; font-size:16px; }
-    td.t { font-size:14px; margin-top:6px; }
+    .wrap { padding:0 20px; }
+    header.top { grid-template-columns:1fr; gap:18px; padding-top:30px; }
+    section.wrap { padding-top:44px; }
     tbody tr:hover td { background:none; }
-    .gal { grid-template-columns:1fr 1fr; grid-auto-rows:140px; }
-    .gal .ph:nth-child(n) { grid-column:span 1; grid-row:span 1; }
-    .gal .ph:nth-child(1), .gal .ph:nth-child(6) { grid-column:span 2; grid-row:span 2; }
+    table, tbody, td { display:block; }
+    td { border:0; padding:0; width:auto !important; }
+
+    .now { display:flex; flex-direction:column; gap:0; }
+    .now > div:first-child { display:contents; }
+    .now > div:first-child > * { order:5; }
+    .now > div:first-child > .role { order:1; } .now > div:first-child > .company { order:2; } .now > div:first-child > h3 { order:3; margin-bottom:12px; }
+    .now-gal { order:4; margin-bottom:18px; }
+
+    .name { font-size:56px; }
+    .who { font-size:19px; }
+    .contact { gap:8px 18px; }
+    .now h3 { font-size:36px; }
+    .now-gal { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:8px; margin-right:-20px; padding-right:20px; scrollbar-width:none; }
+    .now-gal figure, .now-gal figure.big { flex:0 0 84%; height:240px; scroll-snap-align:start; }
+    tr { display:flex; flex-direction:column; padding:0 0 26px; margin-bottom:22px; border-bottom:1px solid var(--rule); }
+    td.i { order:-2; margin-bottom:12px; }
+    td.i .ph { height:auto; aspect-ratio:16/9; }
+    td.y { order:-1; font-size:13px; }
+    td.p { font-size:20px; margin-bottom:6px; }
+    td.t { font-size:13px; margin-top:8px; }
+    td.t b { display:inline; margin-right:6px; }
+    p.skills b { display:inline; margin-right:6px; }
+    p.skills { font-size:13px; }
+    #education td.y { order:0; }
+  
+    /* Lady Davidson: swipe strip like the onBeat gallery */
+    .ld-note { grid-template-columns:1fr; gap:0; }
+    .ld { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:8px; margin-right:-20px; padding-right:20px; scrollbar-width:none; }
+    .ld figure { flex:0 0 72%; scroll-snap-align:start; }
   }
 </style>
 </head>
@@ -125,6 +134,20 @@
       <figure><img src="assets/now/device_photo.jpg" alt="The onBeat device"></figure>
       <figure><img src="assets/now/band_photo.jpg" alt="An onBeat band with the device fitted"></figure>
     </div>
+  </div>
+</section>
+
+<section class="wrap" id="lady-davidson">
+  <h2>Lady Davidson Hospital <span>Trials</span></h2>
+  <div class="ld-note">
+    <p>Trial sessions of onBeat with people with Parkinson's at Lady Davidson Private Hospital in Sydney, as part of my work at Walking Tall.</p>
+    <p class="cap">Participants' faces are blurred.</p>
+  </div>
+  <div class="ld">
+    <figure><img src="assets/lady-davidson/1.jpg" alt="A participant walking a taped course wearing onBeat, guided by a physiotherapist" loading="lazy"></figure>
+    <figure><img src="assets/lady-davidson/3.jpg" alt="A participant walking towards the camera wearing onBeat bands on both ankles" loading="lazy"></figure>
+    <figure><img src="assets/lady-davidson/2.jpg" alt="The team fitting onBeat to a participant" loading="lazy"></figure>
+    <figure><img src="assets/lady-davidson/4.jpg" alt="The Walking Tall team with hospital staff at Lady Davidson Private Hospital" loading="lazy"></figure>
   </div>
 </section>
 
